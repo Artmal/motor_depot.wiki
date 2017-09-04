@@ -1,2 +1,1 @@
-Patterns that were used in database schema development:
-1. Generalization pattern.
+Schema was designed using Db Designer.
