@@ -1,4 +1,4 @@
-Task extension:
+# Task extension for the project
 
 Technologies and plugins and stuff:
 1. Bootstrap 4.
@@ -18,4 +18,3 @@ Functional extensions:
 1. Drivers have garage pages and can add new cars.
 2. Admin and dispatchers can view drivers profiles.
 3. Settings page(change email/password).
-4. 
