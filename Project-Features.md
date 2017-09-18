@@ -5,15 +5,15 @@ Technologies and plugins and stuff:
 2. JQuery: form validation plugin.
 3. Ajax.
 4. reCaptcha.
-5. Forgot password feature.
-6. JQuery: datatables for bootstrap.
-7. JQuery: date range picker.
-8. Spring Core container(DI/Ioc).
-9. Password hashing(BCrypt).
-10. Lombok.
-11. JUnit Data Provider.
+5. JQuery: datatables for bootstrap.
+6. JQuery: date range picker.
+7. Spring Core container(DI/Ioc).
+8. Password hashing(BCrypt).
+9. Lombok.
+10. JUnit Data Provider.
 
 Functional extensions:
 1. Drivers have garage pages and can add new cars.
 2. Admin and dispatchers can view drivers profiles.
 3. Settings page(change email/password).
+4. Forgot password feature.
