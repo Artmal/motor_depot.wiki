@@ -11,6 +11,7 @@ Technologies and plugins and stuff:
 8. Password hashing(BCrypt).
 9. Lombok.
 10. JUnit Data Provider.
+11. Maven
 
 Functional extensions:
 1. Drivers have garage pages and can add new cars.
