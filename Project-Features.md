@@ -8,11 +8,10 @@ Technologies and plugins and stuff:
 5. Forgot password feature.
 6. JQuery: datatables for bootstrap.
 7. JQuery: date range picker.
-8. Settings page.
-9. Spring Core container(DI/Ioc).
-10. Password hashing(BCrypt).
-11. Lombok.
-12. JUnit Data Provider.
+8. Spring Core container(DI/Ioc).
+9. Password hashing(BCrypt).
+10. Lombok.
+11. JUnit Data Provider.
 
 Functional extensions:
 1. Drivers have garage pages and can add new cars.
