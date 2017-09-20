@@ -12,6 +12,7 @@ Technologies and plugins and stuff:
 9. Lombok.
 10. JUnit Data Provider.
 11. Maven
+12. Minified CSS & JS.
 
 Functional extensions:
 1. Drivers have garage pages and can add new cars.
